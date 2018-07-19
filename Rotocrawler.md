@@ -5,4 +5,10 @@ Welcome to the **Rotocrawler** project. This project is built on the [Rock960-Pr
 * [[Design|Design Notes (Rotocrawler)]], and
 * [[Use|Use (Rotocrawler)]].
 
-In the following sections of this page are more details on each page.
+In the following sections of this page are more details on the project.
+
+## Project Objective
+Under construction...
+
+## Bill of Materials
+Under construction...
