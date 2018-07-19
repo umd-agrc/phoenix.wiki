@@ -1,11 +1,11 @@
 **Setup** documentation covers:
 
-* Operating system (OS) installation for the Rock960-Pro board,
-* Robotic Operating System (ROS) installation and workspace creation,
-* OpenCV installation,
-* Tensorflow installation, and
-* Git cloning of this project.
+* [[Operating system (OS) installation | OS Installation]] for the Rock960-Pro board,
+* [[Robotic Operating System (ROS) installation | ROS Installation]] and workspace creation,
+* [[OpenCV installation | OpenCV Installation]],
+* [[Tensorflow installation | Tensorflow Installation]], and
+* [[Git cloning of this project | Rotocrawler Download]].
 
-After these procedures, the Rotocrawler packages can be initialized and deployed on the Rock960-Pro.
+After these procedures, the Rotocrawler packages can be [[initialized | Initialization (Rotocrawler)]] and [[deployed | Use (Rotocrawler)]] on the Rock960-Pro.
 
 [[Return | Rotocrawler]] to project page.
