@@ -1,4 +1,4 @@
-Welcome to the **Rotocrawler** project. This project is built on the Rock960-Pro system-on-a-chip (SoC) architecture. Within this project wiki are instructions on:
+Welcome to the **Rotocrawler** project. This project is built on the [Rock960-Pro](https://www.96boards.org/product/rock960/) system-on-a-chip (SoC) architecture. Within this project wiki are instructions on:
 
 * Setup,
 * Initialization,
