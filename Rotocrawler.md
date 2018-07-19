@@ -7,20 +7,5 @@ Welcome to the **Rotocrawler** project. This project is built on the [Rock960-Pr
 
 In the following sections of this page are more details on each page.
 
-## Design
-Design notes are grouped as follows:
-
-* Image pipeline,
-* Simultaneous localization and mapping (SLAM),
-* Feature engineering,
-* Neural network design,
-* Reinforcement scheme,
-* Simulator design,
-* Mechanical design,
-* Electrical design, and
-* Hardware selection.
-
-These notes should not be taken as a definitive solution to the problems facing a user, and the design notes given within bear no warranty of any kind. _Use at your own risk._
-
 ##Use
 This section details use cases, instructions for physical testing, simulator customization, and possible expansions to the original project goals.
