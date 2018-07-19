@@ -1,4 +1,4 @@
-Welcome to the PhOENiX wiki!
+Welcome to the **PhOENiX** wiki! PhOENiX is currently part of the [University of Maryland Alfred Gessow Rotocraft Center](http://www.agrc.umd.edu/).
 
 There are three projects currently on PhOENiX:
 
