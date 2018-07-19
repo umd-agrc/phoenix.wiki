@@ -1,4 +1,4 @@
-Setup documentation covers:
+**Setup** documentation covers:
 
 * Operating system (OS) installation for the Rock960-Pro board,
 * Robotic Operating System (ROS) installation and workspace creation,
