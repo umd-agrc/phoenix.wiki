@@ -1,4 +1,3 @@
-## Setup
 Setup documentation covers:
 
 * Operating system (OS) installation for the Rock960-Pro board,
