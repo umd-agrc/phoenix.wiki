@@ -6,6 +6,3 @@ Welcome to the **Rotocrawler** project. This project is built on the [Rock960-Pr
 * [[Use|Use (Rotocrawler)]].
 
 In the following sections of this page are more details on each page.
-
-##Use
-This section details use cases, instructions for physical testing, simulator customization, and possible expansions to the original project goals.
