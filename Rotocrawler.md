@@ -7,17 +7,6 @@ Welcome to the **Rotocrawler** project. This project is built on the [Rock960-Pr
 
 In the following sections of this page are more details on each page.
 
-
-## Initialization
-Initialization covers:
-
-* Camera calibration,
-* Launch procedures,
-* Training in the simulator, and
-* Validation of Rotocrawler model.
-
-In addition to these procedures, the design notes detailed below allow for customization of the Rotocrawler model for other projects. This should only be attempted after the user is accustomed to the project.
-
 ## Design
 Design notes are grouped as follows:
 
