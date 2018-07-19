@@ -5,15 +5,15 @@
 
 ***
 
-### [[Rotocrawler]]
+#### [[Rotocrawler]]
 
-##### [[Setup | Setup (Rotocrawler)]]
+**[[Setup | Setup (Rotocrawler)]]**
 
-##### [[Initialization | Initialization (Rotocrawler)]]
+**[[Initialization | Initialization (Rotocrawler)]]**
 
-##### [[Design Notes | Design Notes (Rotocrawler)]]
+**[[Design Notes | Design Notes (Rotocrawler)]]**
 
-##### [[Use | Use (Rotocrawler)]]
+**[[Use | Use (Rotocrawler)]]**
 
 
 ***
