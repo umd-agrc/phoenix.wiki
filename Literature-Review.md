@@ -5,4 +5,4 @@ Notable papers has been organized according to the field of research and alphabe
   
 #### Reinforcement Learning
 
-[[Meta-Learning Shared Hierarchies]] by K. Frans, J. Ho, X. Chen, P. Abbeel, and J. Schulman -- 
+**[[Meta-Learning Shared Hierarchies]]** _by K. Frans, J. Ho, X. Chen, P. Abbeel, and J. Schulman_ -- 
