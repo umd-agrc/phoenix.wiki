@@ -6,4 +6,4 @@ There are three projects currently on PhOENiX:
 2. [[Rotocrawler]], and
 3. [[ImaNet]].
 
-To see documentation for each project, including setup and install guides, please visit the corresponding project page.
+To see documentation for each project, including setup and install guides, please visit the corresponding project page. To see associated literature with each project, please see the [[Literature Review]] section.
