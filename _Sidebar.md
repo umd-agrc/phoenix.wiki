@@ -4,7 +4,7 @@
 
 
 ***
-#### [[Rotocrawler]]
+**[[Rotocrawler]]**
 >**[[Setup | Setup (Rotocrawler)]]** <br>
 >**[[Initialization | Initialization (Rotocrawler)]]** <br>
 >**[[Design Notes | Design Notes (Rotocrawler)]]** <br>
