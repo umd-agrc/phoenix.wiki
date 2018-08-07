@@ -3,7 +3,7 @@
 * [[Operating system (OS) installation | OS Installation]] for the Rock960-Pro board,
 * [[Robotic Operating System (ROS) installation | ROS Installation]] and [[workspace creation | Setting up a ROS workspace]],
 * [[OpenCV installation | OpenCV Installation]],
-* [[Cartographer installation | Cartographer Installation]]
+* [[Cartographer installation | Cartographer Installation]],
 * [[Tensorflow installation | Tensorflow Installation]], and
 * [[Git cloning of this project | Rotocrawler Download]].
 
