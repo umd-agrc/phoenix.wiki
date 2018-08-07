@@ -6,10 +6,10 @@
 ***
 
 #### [[Rotocrawler]]
->**[[Setup | Setup (Rotocrawler)]]**
->**[[Initialization | Initialization (Rotocrawler)]]**
->**[[Design Notes | Design Notes (Rotocrawler)]]**
->**[[Use | Use (Rotocrawler)]]**
+>**[[Setup | Setup (Rotocrawler)]]** <br>
+>**[[Initialization | Initialization (Rotocrawler)]]** <br>
+>**[[Design Notes | Design Notes (Rotocrawler)]]** <br>
+>**[[Use | Use (Rotocrawler)]]** <br>
 ***
 
 ##### [[ImaNet]]
