@@ -1,6 +1,6 @@
 Initialization covers:
 
-* [[Launch procedures | Launch Instructions]] and  [camera calibration](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration),
+* [Launch procedures](http://wiki.ros.org/stereo_image_proc/Tutorials/Using%20OpenCV%20for%20Image%20Processing) and  [camera calibration](http://wiki.ros.org/camera_calibration/Tutorials/StereoCalibration),
 * [[Training in the simulator | Training (Rotocrawler)]], and
 * [[Validation of Rotocrawler model | Validation (Rotocrawler)]].
 
