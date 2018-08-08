@@ -27,3 +27,25 @@ And copy the built files into `/usr/local/lib`:
 sudo cp rkdeveloptool /usr/local/lib
 ```
 #### Step 2: Download the OS Image
+First, [download the tarball](https://www.96boards.org/documentation/consumer/rock/downloads/ubuntu.md.html) from the RK-group website.
+
+Path to the tarball and extract it:
+```
+cd /path/to/tarball
+tar -xvzf rock960_ubuntu_server_16.04_arm64_20180115.tar.gz
+cd rock960_ubuntu_server_16.04_arm64_20180115
+```
+This directory should contain `rk3399_loader_v1.08.106.bin`, a Readme, and `system.img`.
+
+#### Step 3: Boot into MaskRom mode
+Next, it is important to boot into MaskROM mode on the Rock960. To do so:
+
+1. Plug in the Rock960 to an appropriate power source
+2. Plug in the USB C-type to A-type cable to your host machine and the Rock960
+3. Press and hold the 'MaskROM' button
+4. While holding the 'MaskROM' button, quickly press the 'RESET' button
+5. Release the 'MaskROM' button
+
+Now we can check to see if the Rock960 appears on the host PC. Type `system_profiler SPUSBDataType` into the terminal on the host PC. A listing of all USB-connected devices should appear. Find one whose vendor ID shows `Rockchip`. If it doesn't appear, try repeating the above steps while holding the MaskROM button for longer before resetting.
+
+#### Step 4: 
