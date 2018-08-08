@@ -62,3 +62,5 @@ And finally connect to the network of choice,
 nmcli d wifi connect <SSID> password <password>
 ```
 where `<SSID>` is the name of the network and `<password>` is the password.
+===
+After completing the OS setup, ROS can be downloaded, installed, and a catkin workspace can be set up.
