@@ -48,4 +48,18 @@ Next, it is important to boot into MaskROM mode on the Rock960. To do so:
 
 Now we can check to see if the Rock960 appears on the host PC. Type `system_profiler SPUSBDataType` into the terminal on the host PC. A listing of all USB-connected devices should appear. Find one whose vendor ID shows `Rockchip`. If it doesn't appear, try repeating the above steps while holding the MaskROM button for longer before resetting.
 
-#### Step 4: 
+#### Step 4: Prepare flash environment
+From your current working directory, run the following command to download and run the mini-loader to initialize the DRAM on the Rock960.
+```
+rkdeveloptool db rk3399_loader_v1.08.106.bin
+```
+#### Step 5: Flash images onto ROCK960 eMMC and reboot
+Write the `system.img` file to the Rock960's eMMC with:
+```
+rkdeveloptool wl 0 system.img
+```
+After it finishes, reboot with:
+```
+rkdeveloptool rd
+```
+Now disconnect the host PC, plug in a keyboard, and HDMI display. A login screen should greet you. To setup the OS and install the necessary software, please see [[]]
