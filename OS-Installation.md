@@ -62,4 +62,4 @@ After it finishes, reboot with:
 ```
 rkdeveloptool rd
 ```
-Now disconnect the host PC, plug in a keyboard, and HDMI display. A login screen should greet you. To setup the OS and install the necessary software, please see [[]]
+Now disconnect the host PC, plug in a keyboard, and HDMI display. A login screen should greet you. To setup the OS and install the necessary software, please see [[OS Initialization]].
