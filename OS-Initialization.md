@@ -121,4 +121,4 @@ UUID=4EBC-EC28                            /boot         vfat   umask=000       0
 ```
 replacing the UUID's of the `/` directory and the SD card (mounted at `/media/extsd`) with their appropriate values. THis completes the OS setup and initialization.
 
-After completing the OS setup, [[ROS can be downloaded, installed, and a catkin workspace can be set up | ROS Installation]].
+After completing the OS setup, [[ROS can be downloaded, installed, | ROS Installation]]  and a [[catkin workspace can be set up | Workspace Creation]].
