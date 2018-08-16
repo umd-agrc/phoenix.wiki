@@ -2,7 +2,7 @@
 
 * [[Operating system (OS) installation | OS Installation]] for the Rock960-Pro board,
 * [[OS Initialization]],
-* [[Robotic Operating System (ROS) installation | ROS Installation]] and [[workspace creation | Setting up a ROS workspace]],
+* [[Robotic Operating System (ROS) installation | ROS Installation]] and [[workspace creation | Workspace Creation]],
 * [[OpenCV installation | OpenCV Installation]],
 * [[Cartographer installation | Cartographer Installation]],
 * [[Tensorflow installation | Tensorflow Installation]], and
