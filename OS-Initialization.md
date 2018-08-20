@@ -85,9 +85,24 @@ This returns information about the various partitions. If unsure of which partit
 
 Then run
 ```
-insert here
+sudo umount /dev/mmcblk0
+sudo parted /dev/mmcblk0
+# It will now enter the parted utility
+(parted) mklabel gpt
+(parted) quit
+# This exits the parted utility
+fdisk /dev/mmcblk0
+p
+n
+   p
+   <sector>
+   <size>
+p
+t
+w
+mkfs.ext3 /dev/mmcblk0p1
 ```
-This formats the SD card as a FAT32 file system directory.
+Replace `<sector>` and `<size>` with the sectors allocated to the partition and the size of the partition, respectively (it should be all of the SD card). Additionally, make sure to select the `ext4` filesystem when pressing `t`. The above process formats the SD card as an ext4 file system in a GUID partition table, which matches the installed OS on the eMMC flash memory.
 
 #### Mounting the SD card
 After formatting it, mount it to the Rock960's filesystem. This will be done manually to establish the mounting point, but afterwards the process will be automated, as explained in the following section.
