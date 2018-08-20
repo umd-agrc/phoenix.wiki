@@ -117,7 +117,7 @@ This will create a directory for the mounting point, and then mount the SD card 
 #### Automated mounting
 Once the mount point has been created, the `/etc/fstab` file must be properly configured. This will enable automatic mounting of the SD-card. **NOTE**: it is important that this is done properly, as failure to do so may brick the Rock960!
 
-First, determine the UUID values of the mounted drives with `blkid`. They should be the two mounted partitions under `/` and `/media/extsd`.
+First, determine the UUID values of the mounted drives with `blkid`. They should be the two mounted partitions under `/` and `/opt`.
 
 At this point, using a preferred command line editor, edit `/etc/fstab` and replace the commented line with the following:
 ```
@@ -134,6 +134,6 @@ UUID=b921b045-1df0-41c3-af44-4c6f280d3fae /             ext4   defaults        1
 UUID=832C-1F0F                            /opt          ext4   defaults        0    0
 UUID=4EBC-EC28                            /boot         vfat   umask=000       0    2
 ```
-replacing the UUID's of the `/` directory and the SD card (mounted at `/media/extsd`) with their appropriate values. THis completes the OS setup and initialization.
+replacing the UUID's of the `/` directory and the SD card (mounted at `/opt`) with their appropriate values. This completes the OS setup and initialization.
 
 After completing the OS setup, [[ROS can be downloaded, installed, | ROS Installation]]  and a [[catkin workspace can be set up | Workspace Creation]].
