@@ -101,6 +101,7 @@ p
 t
 w
 mkfs.ext3 /dev/mmcblk0p1
+e2label /dev/mmcblk0p1 opt
 ```
 Replace `<sector>` and `<size>` with the sectors allocated to the partition and the size of the partition, respectively (it should be all of the SD card). Additionally, make sure to select the `ext4` filesystem when pressing `t`. The above process formats the SD card as an ext4 file system in a GUID partition table, which matches the installed OS on the eMMC flash memory.
 
