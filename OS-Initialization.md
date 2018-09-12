@@ -132,7 +132,7 @@ At this point, using a preferred command line editor, edit `/etc/fstab` and repl
 #
 # device                                  directory     type   options         freq pass
 UUID=b921b045-1df0-41c3-af44-4c6f280d3fae /             ext4   defaults        1    1
-UUID=832C-1F0F                            /opt          ext4   defaults        0    0
+UUID=b223fee9-ec0b-4331-b8db-92fa849822e4 /opt          ext4   defaults        0    0
 UUID=4EBC-EC28                            /boot         vfat   umask=000       0    2
 ```
 replacing the UUID's of the `/` directory and the SD card (mounted at `/opt`) with their appropriate values. This completes the OS setup and initialization.
