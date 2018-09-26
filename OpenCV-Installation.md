@@ -16,18 +16,18 @@ Now OpenCV can be downloaded.
 ### Downloading OpenCV
 Both OpenCV 3.1.0 and the third-party folders need to be downloaded. To do so:
 ```
-cd /opt
+cd ~
 git clone https://github.com/opencv/opencv.git
 cd opencv 
-git checkout 3.1.0 
+git checkout 3.3.1 
 cd ..
 ```
 And
 ```
-cd /opt
+cd ~
 git clone https://github.com/opencv/opencv_contrib.git
 cd opencv_contrib
-git checkout 3.1.0
+git checkout 3.3.1
 cd ..
 ```
 Next OpenCV will be compiled.
